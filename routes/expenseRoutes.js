@@ -31,7 +31,7 @@ router.get("/stats", getExpenseStats);
 router.get("/filtered", getFilteredExpenses);
 
 // Get expenses for current user (paginated)
-router.get("/my", getExpensesByUser);
+router.get("/:id", getExpensesByUser);
 
 // Get all expenses (admin only)
 router.get("/", getExpenses);
